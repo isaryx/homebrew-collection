@@ -1,28 +1,28 @@
 class Skm < Formula
   desc "Manage AI agent skills from one local library"
   homepage "https://github.com/isaryx/skill-manager"
-  version "0.5.1"
+  version "0.7.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/isaryx/skill-manager/releases/download/v0.5.1/skm-0.5.1-macos-arm64.tar.gz"
-      sha256 "80055cadab4bf90c797c80fd5c89339c37eb739d3303dd57bffb6af9512f4acf"
+      url "https://github.com/isaryx/skill-manager/releases/download/v0.7.1/skm-0.7.1-macos-arm64.tar.gz"
+      sha256 "930ae7673f02390a475a281ab1238716a879225d7c20fcfab462c11a46ed50f1"
     end
     on_intel do
-      url "https://github.com/isaryx/skill-manager/releases/download/v0.5.1/skm-0.5.1-macos-x86_64.tar.gz"
-      sha256 "886d45331c5c2082f545ff360a35453234fbc2c40506ab5f2818505db5f727c9"
+      url "https://github.com/isaryx/skill-manager/releases/download/v0.7.1/skm-0.7.1-macos-x86_64.tar.gz"
+      sha256 "2c396d16c14a93aa28f0c76ab9a9885a3de7a421524e05a187b40510c4fb3694"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/isaryx/skill-manager/releases/download/v0.5.1/skm-0.5.1-linux-arm64.tar.gz"
-      sha256 "407dad286cf9688f64a3e9f39380108f3c936f10ec0b3fe6affcdb72716bb765"
+      url "https://github.com/isaryx/skill-manager/releases/download/v0.7.1/skm-0.7.1-linux-arm64.tar.gz"
+      sha256 "c1ed48db737a2671233dc577e963f2916b7f8d0ba72a898927e425d84df2b32c"
     end
     on_intel do
-      url "https://github.com/isaryx/skill-manager/releases/download/v0.5.1/skm-0.5.1-linux-x86_64.tar.gz"
-      sha256 "9c2014b1b86b908072aabf09e60edc824e50ceb11d72b24455531eceb3e4f827"
+      url "https://github.com/isaryx/skill-manager/releases/download/v0.7.1/skm-0.7.1-linux-x86_64.tar.gz"
+      sha256 "fd9403224feb289acd8e494018be5caf0a58692b1d9675ab4ed94dc70210d7af"
     end
   end
 
